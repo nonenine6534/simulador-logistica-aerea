@@ -1,21 +1,32 @@
 # Simulador de logística aérea
 
-Planifica cargas de transporte y reparto por capacidad disponible.
+Planifica el reparto de cargas de transporte entre aeronaves según su
+capacidad en kg y la prioridad de cada carga (ayuda humanitaria / ejercicio
+simulado).
 
-Categoría: Sistemas militares (simulación y gestión). Proyecto de Carlos Destrades (nonenine6534), parte de su serie de 70 repositorios de práctica.
+## Problema que resuelve
 
-## Cómo correrlo
+Repartir a ojo deja cargas urgentes fuera o sobrecarga una aeronave. El
+algoritmo ordena por prioridad (las urgentes primero) y coloca cada carga en
+la aeronave con más espacio libre donde quepa, sin superar nunca la
+capacidad; lo que no cabe queda listado como pendiente, no se pierde.
+
+## Cómo ejecutar
 
 ```bash
 python3 main.py
+python3 test_main.py
 ```
 
-## Qué incluye
+Sin dependencias.
 
-- Código fuente pequeño, comentado y ejecutable sin dependencias externas.
-- Datos de ejemplo para probarlo al instante.
-- `main.py` con simulación determinista y datos de ejemplo.
+## Ejemplo
+
+Dos transportes (1000 y 600 kg) y cinco cargas: medicamentos, agua,
+alimentos, herramientas y repuestos. La salida muestra kg y % de ocupación
+por aeronave y las cargas sin transportar, si las hay.
 
 ## Nota
 
-Proyecto educativo y de simulación/gestión. No contiene instrucciones de armas ni datos reales sensibles.
+Proyecto de práctica de Carlos Destrades (nonenine6534), serie de 70 repos.
+Simulación educativa con datos inventados.
